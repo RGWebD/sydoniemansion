@@ -419,3 +419,27 @@ h1 .scr,h2 .scr{display:block;font-size:1.05em;line-height:1;margin-top:.05em}
 .rate .incl li{display:block;padding:.35rem 0 .35rem 1.7rem;border-bottom:1px solid rgba(217,187,127,.18)}
 .rate .incl li::before{top:.5em}
 @media (max-width:900px){.own-ph .frame{max-width:240px}.own-ph .scr{font-size:2rem}}
+
+/* hero mobile bar clearance: whole rating/award card stays above the sticky Call / Book bar */
+@media (max-width:1020px){
+ .hero{min-height:0}
+ /* bottom padding = bar height (~69px) + gap */
+ .hero-in{padding:2.6rem 0 calc(5.4rem + env(safe-area-inset-bottom))}
+ .card-chip{margin-top:1.3rem}
+}
+@media (max-width:1020px) and (max-height:780px){
+ .hero-in{padding-top:1.6rem}
+ .hero h1{font-size:clamp(2.5rem,11vw,3rem)}
+ .hero-scr{font-size:1.9rem;margin-bottom:.6rem}
+ .hero-lede{font-size:1rem;line-height:1.55;margin-bottom:.8rem}
+ .hero .btns{gap:.55rem}
+ .hero .btn{min-height:44px;padding:.7rem 1.3rem}
+ .card-chip{margin-top:.9rem}
+ .card-chip>span{padding:.6rem 1.1rem}
+}
+
+/* short phones: hero buttons side by side so the card clears the bar */
+@media (max-width:1020px) and (max-height:780px){
+ .hero .btns{flex-wrap:nowrap}
+ .hero .btn{white-space:nowrap;font-size:.76rem;letter-spacing:.1em;padding:.7rem 1rem}
+}
